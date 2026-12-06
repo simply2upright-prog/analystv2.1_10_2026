@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:14:48+00:00",
+ "updated": "2026-12-06T14:28:42+00:00",
  "tickers": {
   "000270.KS": {
    "name": "KIA CORP.",
@@ -1569,7 +1569,7 @@
    "name": "Alexandria Real Estate Equities",
    "long_name": "Alexandria Real Estate Equities, Inc.",
    "sector": "Real Estate",
-   "industry": "REIT - Office",
+   "industry": "REIT - Healthcare Facilities",
    "exchange": "NYQ",
    "currency": "USD",
    "quote_type": "EQUITY",
@@ -3235,7 +3235,7 @@
   },
   "DEQ.DE": {
    "name": "Deutsche EuroShop SE          N",
-   "long_name": "Deutsche EuroShop AG",
+   "long_name": "Deutsche EuroShop SE",
    "sector": "Real Estate",
    "industry": "Real Estate Services",
    "exchange": "GER",
@@ -4536,8 +4536,8 @@
   "GN.CO": {
    "name": "GN Store Nord A/S",
    "long_name": "GN Store Nord A/S",
-   "sector": "Healthcare",
-   "industry": "Medical Devices",
+   "sector": "Technology",
+   "industry": "Consumer Electronics",
    "exchange": "CPH",
    "currency": "DKK",
    "quote_type": "EQUITY",
@@ -4820,7 +4820,7 @@
    "name": "Hecla Mining Company",
    "long_name": "Hecla Mining Company",
    "sector": "Basic Materials",
-   "industry": "Other Precious Metals & Mining",
+   "industry": "Silver",
    "exchange": "NYQ",
    "currency": "USD",
    "quote_type": "EQUITY",

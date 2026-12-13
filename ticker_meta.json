@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:28:42+00:00",
+ "updated": "2026-12-13T19:54:53+00:00",
  "tickers": {
   "000270.KS": {
    "name": "KIA CORP.",
@@ -1190,7 +1190,7 @@
   },
   "AES": {
    "name": "The AES Corporation",
-   "long_name": "The AES Corporation",
+   "long_name": "The AES Corp",
    "sector": "Utilities",
    "industry": "Utilities - Diversified",
    "exchange": "NYQ",
@@ -2123,8 +2123,8 @@
    "country": "United Kingdom"
   },
   "BLNK": {
-   "name": "Blink Charging Co.",
-   "long_name": "Blink Charging Co.",
+   "name": "Blink Energy Co.",
+   "long_name": "Blink Energy Co.",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "exchange": "NCM",

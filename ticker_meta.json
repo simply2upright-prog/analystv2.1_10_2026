@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:54:53+00:00",
+ "updated": "2026-12-20T10:47:03+00:00",
  "tickers": {
   "000270.KS": {
    "name": "KIA CORP.",
@@ -9162,8 +9162,8 @@
    "isin": "US7156841063"
   },
   "TLX.DE": {
-   "name": "Talanx AG                     N",
-   "long_name": "Talanx AG",
+   "name": "Talanx SE                     N",
+   "long_name": "Talanx SE",
    "sector": "Financial Services",
    "industry": "Insurance - Diversified",
    "exchange": "GER",

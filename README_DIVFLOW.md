@@ -17,3 +17,9 @@ Das Skript nutzt `engine.py` (Indikatoren, Kriterien, Klassifikation) und fragt 
 
 ## Kerzen-Speicher
 `divflow_bars.json.gz` speichert je Ticker die letzten 8 Kerzen. Fehlt Yahoo später die neueste Kerze (Wochenende, Europa), wird die gespeicherte wieder angehängt. Zusätzlicher Lauf werktags 17:55 UTC (nach dem Europa-Mail-Scan).
+
+## Stündliche Kurse (22.12.2026)
+`divflow_prices.py` (Hauptverzeichnis) und `divflow_prices.yml` (`.github/workflows/`): werktags stündlich aktuelle Kurse, abgelegt als einzige Datei auf dem Zweig `prices`. Der Zweig wird jedes Mal ersetzt, das Repo wächst dadurch nicht.
+
+## Termine trotz Drosselung (22.12.2026)
+`divflow_events.py`: eigene Titel zuerst, bei Drosselung durch Yahoo gemeinsame Pausen, fehlende Titel behalten die Daten aus dem vorigen Lauf.
